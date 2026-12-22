@@ -40,7 +40,7 @@ const int STN3_PIN = A3;
 const int STN4_PIN = A4;
 
 // --- startup & station ---
-long stationDist = 1 * 60;
+long stationDist = 7 * 60;
 bool calibrateAtStartup = true;
 bool testStationMode = false;
 
